@@ -1,0 +1,12 @@
+.rdoc_options
+.yardopts
+.fire/digest
+.yardoc
+doc
+log
+pkg
+tmp
+web
+sample/.rdoc
+man/*.1
+man/*.html

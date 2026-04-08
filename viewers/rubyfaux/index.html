@@ -1,0 +1,109 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="generator" content="Rubyfaux" />
+
+  <title>API</title>
+
+  <link rel="shortcut icon" type="image/x-icon" href="assets/favicon.ico" />
+
+  <!-- Provide console simulation for firebug-less environments -->
+  <script src="assets/javascripts/firebug.js"></script>
+
+  <!-- Provides JQuery framework. -->
+  <script src="assets/javascripts/jquery-1.6.2.min.js"></script>
+
+  <!-- Provides rdoc support. -->
+  <script src="assets/javascripts/rundown.js"></script>
+
+  <!-- Provides templating system. -->
+  <script src="assets/javascripts/handlebars.runtime.js"></script>
+  <script src="assets/javascripts/handlebars.templates.js"></script>
+  <script src="assets/javascripts/handlebars.helpers.js"></script>
+
+  <!-- Provides history system. -->
+  <script src="assets/javascripts/jquery.history.js"></script>
+
+  <!-- Provides search filtering. -->
+  <script src="assets/javascripts/quicksearch.js"></script>
+
+  <!-- Provides syntax highlighting support. -->
+  <!-- source: http://yandex.st/highlightjs/6.0/highlight.min.js -->
+  <script src="assets/javascripts/highlight.min.js"></script>
+  <!-- source: http://yandex.st/highlightjs/6.0/styles/default.min.css -->
+  <link rel="stylesheet" href="assets/stylesheets/highlight/default.min.css">
+
+  <!-- Provides keyboard shortcuts. -->
+  <script src="assets/javascripts/keymaster.js"></script>
+
+  <!-- Rubyfaux javascript -->
+  <script type="text/javascript" charset="utf-8" src="assets/javascripts/rubyfaux.js"></script>
+  <script type="text/javascript" charset="utf-8" src="assets/javascripts/main.js"></script>
+ 
+  <!-- Rubyfaux stylesheets -->
+  <link rel="stylesheet" type="text/css" href="assets/stylesheets/reset.css" />
+  <link rel="stylesheet" type="text/css" href="assets/stylesheets/low.css" />
+  <link rel="stylesheet" type="text/css" href="assets/stylesheets/screen.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="assets/stylesheets/print.css"  media="print"  />
+  <link rel="stylesheet" type="text/css" href="assets/stylesheets/prettify.css" media="screen" />
+
+  <!-- Ready -->
+  <script type="text/javascript">
+    $(document).ready(function(){
+	    //hookHighlightSyntax();
+	    //hookQuickSearch();
+      Rubyfaux.bootup();
+	    // $('ul.link-list a').bind( "click", highlightClickTarget );
+    });
+  </script>
+
+</head>
+<body>
+
+<div id="page">
+
+  <div id="header">
+    <div id="title"></div>
+    <div id="nav"></div>
+  </div>
+
+  <hr class="hidden-modern">
+
+  <div id="main-wrapper">
+    <div id="main">
+      <div id="content-wrapper">
+
+        <div id="heading-wrapper-1">
+          <div id="heading-wrapper-2">
+            <div id="heading"></div>
+          </div>
+        </div>
+
+        <div id="content" style="clear: both;"></div>
+
+      </div>
+
+      <hr class="hidden-modern" />
+
+      <div id="sidebar-wrapper">
+        <div id="sidebar"></div>
+      </div>
+
+    </div>
+
+    <div id="searchbox"></div>
+  </div>
+
+  <hr class="hidden-modern">
+
+  <div id="footer">
+    <div id="nav"></div>
+    <div id="copyright" class="fine-print">
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

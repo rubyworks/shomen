@@ -1,0 +1,133 @@
+<html>
+<head>
+  <title>API</title>
+  <!-- -->
+  <link rel="stylesheet" href="assets/stylesheets/normalize.css" />
+
+  <!-- Provides JQuery framework. -->
+  <script src="http://code.jquery.com/jquery-1.6.2.min.js"></script>
+
+  <!-- Provides history system. -->
+  <script src="assets/javascripts/jquery.history.js"></script>
+
+  <!-- Provides rdoc support. -->
+  <script src="assets/javascripts/rundown.js"></script>
+
+  <!-- Provides templating system. -->
+  <script src="assets/javascripts/handlebars.runtime.js"></script>
+  <script src="assets/javascripts/handlebars.templates.js"></script>
+  <script src="assets/javascripts/handlebars.helpers.js"></script>
+
+  <!-- Provides search filtering. -->
+  <script src="assets/javascripts/quicksearch.js"></script>
+
+  <!-- Provides markdown support. -->
+  <script src="assets/javascripts/hypervisor.js"></script>
+
+  <!-- Provides syntax highlighting support. -->
+  <script src="http://yandex.st/highlightjs/6.0/highlight.min.js"></script>
+  <link rel="stylesheet" href="http://yandex.st/highlightjs/6.0/styles/default.min.css">
+
+  <!-- Provides keyboard shortcuts. -->
+  <script src="assets/javascripts/keymaster.js"></script>
+
+  <!-- -->
+  <script>
+    var documentation;
+    var documentation_by_id = {};
+    //var converter = new Rundown.converter();  /* TODO: support other formats */
+
+    $(document).ready(function(){
+      HyperVisor.bootup();               // initialize app
+    });
+
+    //hljs.tabReplace = '  ';
+    //hljs.initHighlightingOnLoad();
+  </script>
+
+  <!-- Provides the slider/mousewheel widget.
+  <scrip src="http://cdn.jquerytools.org/1.2.5/full/jquery.tools.min.js"></script>
+  -->
+  <script src="assets/javascripts/jquery.mousewheel.min.js"></script>
+
+  <!--  -->
+  <link rel="stylesheet" href="assets/stylesheets/customize.css" />
+</head>
+
+<body>
+  <div id="header">
+    <div id="header-resources">
+      <!-- template: meta-resources -->
+    </div>
+
+    <div id="header-title">
+      <!-- template: meta-title -->
+    </div>
+
+    <br style="clear: both;" />
+  </div>
+
+  <div id="ribbon">
+    <table width="100%">
+    <tr>
+      <th>Search</th>
+      <td>
+        <div id="search-field">
+          <input id="search-input"  type="text" value="" />
+          <input id="search-letter" type="hidden" value="" style="width: 1.5em;" /> &nbsp;
+          <span id="abctabs">
+            <!-- template: abctabs -->
+          </span>
+        </div>
+      </td>
+    </tr> <tr>
+      <th style="width: 50px;">FILES</th>
+      <td>
+        <div id="f" class="slider scroll">
+          <ul id="file" class="slider items">
+            <!-- template: link-file -->
+          </ul>
+        </div>
+      </td>
+    </tr> <tr>
+      <th style="width: 50px;">CLASSES</th>
+      <td>
+        <div id="c" class="slider scroll">
+          <ul id="classes" class="slider items">
+            <!-- template: link-class/link-module -->
+          </ul>
+        </div>
+      </td>
+    </tr> <tr>
+      <th style="width: 50px;">METHODS</th>
+      <td>
+        <div id="m" class="slider scroll">
+          <ul id="methods" class="slider items">
+            <!-- tamplate: link-method -->
+          </ul>
+        </div>
+      </td>
+    </tr>
+    </table>
+  </div>
+
+  <div id="infobox">
+    <!-- template: info-* -->
+
+    <div id="raw" class="box">
+      <div class="right-floating-horizontal-menu">
+        <button onclick="HyperVisor.viewMeta();">Detail</button>
+        <button onclick="$('#raw').hide();"">X</button> <!-- Rawhide! (whipcrack!) -->
+      </div>
+      <h2>doc.json</h2>
+    </div>
+  </div>
+
+  <div id="footer">
+    <span id="copyrights">
+      <!-- template: meta-copyright -->
+    </span>
+    Website generated with <a href="http://rubyworks.github.com/hypervisor">Hypervisor</a>.
+  </div>
+</body>
+</html>

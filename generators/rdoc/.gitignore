@@ -1,0 +1,11 @@
+.rdoc_options
+.fire/digest
+.rdoc
+doc
+log
+pkg
+tmp
+web
+sample/.rdoc
+man/*.1
+man/*.html

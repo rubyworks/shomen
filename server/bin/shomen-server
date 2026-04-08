@@ -1,0 +1,4 @@
+#!/usr/bin/env ruby
+require 'shomen-server'
+Shomen::Server::CLI.run(*ARGV)
+

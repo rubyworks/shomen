@@ -1,0 +1,10 @@
+.fire/digest
+.rdoc_options
+.yardoc
+doc
+log
+pkg/*.gem
+tmp
+web
+work/sandbox/.yardoc
+work/sandbox/.rdoc
